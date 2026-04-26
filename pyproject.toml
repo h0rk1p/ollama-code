@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-code"
+version = "0.1.0"
+description = "A terminal-native AI coding agent powered by local Ollama models. Like Claude Code, but offline and free."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "h0rk1p" }]
+requires-python = ">=3.9"
+keywords = ["ollama", "llm", "agent", "cli", "coding", "ai", "local"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "httpx>=0.25",
+    "rich>=13.0",
+    "prompt_toolkit>=3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/h0rk1p/ollama-code"
+Issues = "https://github.com/h0rk1p/ollama-code/issues"
+
+[project.scripts]
+ollama-code = "ollama_code.cli:main"
+
+[tool.setuptools]
+packages = ["ollama_code"]
